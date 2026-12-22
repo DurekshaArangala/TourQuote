@@ -1,20 +1,23 @@
+
 # Python
 __pycache__/
 *.py[cod]
 
-# Virtual environment
+# Virtual environments
 .venv/
 venv/
 
-# Environment variables
+# Secrets
 .env
+.env.example
+.streamlit/secrets.toml
 
 # Database
 *.db
 *.sqlite
 *.sqlite3
 
-# Testing
+# Tests
 .pytest_cache/
 .coverage
 
