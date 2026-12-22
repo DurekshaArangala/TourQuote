@@ -1,0 +1,11 @@
+fastapi  # Backend
+uvicorn[standard] #Runs the backend server
+sqlalchemy #Communicates with SQLite
+pydantic #Data validation and settings management
+pydantic-settings #Settings management
+python-dotenv #Environment variable management
+groq #LLM API client
+streamlit #Frontend
+requests #HTTP client
+pytest #Testing
+httpx #HTTP client
